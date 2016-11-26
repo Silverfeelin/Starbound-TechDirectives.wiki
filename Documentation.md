@@ -9,7 +9,7 @@
 * [disableDirectives](#disabledirectives)
 * [removeDirectives](#removedirectives)
 
-* [Debugging functions](#debugging)
+[Debugging functions](#debugging)
 
 ---
 
