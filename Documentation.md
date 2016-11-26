@@ -118,3 +118,29 @@ Parameter | Description
 ---
 
 ## Debugging
+
+### getDirectives
+
+```lua
+tech.getDirectives(name)
+```
+
+Returns the object created when appending directives, in it's current state. It is not recommended manually editing this object; the described functions on this page handle this.
+
+Parameter | Description
+---|---
+`name` | Identifier of appended directives.
+
+
+### logDirectives
+
+```lua
+tech.logDirectves(enabled, disabled)
+```
+
+Used to log the names of all enabled and/or disabled appended directives.
+
+Parameter | Description
+---|---
+`enabled` | Indicates if enabled directives should be logged.
+`disabled` | Indicates if disabled directives should be logged.
