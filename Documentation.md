@@ -1,12 +1,12 @@
 #### Quick Reference
 
-* [tech.appendDirectives](#tech.appendDirectives)
-* [tech.updateDirectives](#tech.updateDirectives)
-* [tech.toggleDirectives](#tech.toggleDirectives)
+* [appendDirectives](#appendDirectives)
+* [updateDirectives](#updateDirectives)
+* [toggleDirectives](#toggleDirectives)
 
 ---
 
-#### tech.appendDirectives
+#### appendDirectives
 
 ```lua
 tech.appendDirectives(name, directives, priority, enabled)
@@ -23,7 +23,7 @@ Parameter | Description
 
 ---
 
-#### tech.updateDirectives
+#### updateDirectives
 
 ```lua
 tech.updateDirectives(name, directives)
@@ -38,7 +38,7 @@ Parameter | Description
 
 ---
 
-#### tech.toggleDirectives
+#### toggleDirectives
 
 ```lua
 tech.toggleDirectives(name, enabled)
