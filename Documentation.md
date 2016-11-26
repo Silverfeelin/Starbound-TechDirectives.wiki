@@ -119,6 +119,8 @@ Parameter | Description
 
 ## Debugging
 
+You generally do not have to use these functions, but they might come in handy while implementing the library.
+
 ### getDirectives
 
 ```lua
