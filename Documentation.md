@@ -1,7 +1,11 @@
 #### Quick Reference
 [tech.appendDirectives](#test)
+[tech.updateDirectives](#test2)
+[tech.toggleDirectives](#test3)
 
 ---
+
+<p id="test"></p>
 
 ```lua
 tech.appendDirectives(name, directives, priority, enabled)
@@ -18,6 +22,8 @@ Parameter | Description
 
 ---
 
+<p id="test2"></p>
+
 ```lua
 tech.updateDirectives(name, directives)
 ```
@@ -29,3 +35,17 @@ Parameter | Description
 `name` | Identifier of appended directives.
 `directives` | Valid [directives string](http://starbounder.org/Modding:Image_Processing_Directives). Can be empty (`""` or `nil`).
 
+---
+
+<p id="test3"></p>
+
+```lua
+tech.toggleDirectives(name, enabled)
+```
+
+Used to enable or disable previously appended directives. The directives will be applied to your character in both case.
+
+Parameter | Description
+---|---
+`name` | Identifier of appended directives.
+`enabled ` | Indicates if the appended directives should be enabled or not. Defaults to the opposite of the current status.
