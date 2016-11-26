@@ -12,11 +12,3 @@ Parameter | Description
 `priority` | The order priority in which directives are applied. Directives with a smaller priority value will be applied before directives with a bigger priority value.
 `enabled ` | Indicates if the appended directives should be enabled or not. Defaults to `true`.
 
-#### Examples
-
-```lua
-  -- Append and activate a directive string that makes your character white.
-  tech.appendDirectives("white", "?setcolor=ffffff", 1)
-  -- Append but do not activate a directive string that makes your character glow red.
-  tech.appendDirectives("glow", "?border=2;ff0000ff;ff000000", 2, false)
-```
