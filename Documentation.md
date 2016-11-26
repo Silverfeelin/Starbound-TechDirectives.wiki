@@ -16,3 +16,16 @@ Parameter | Description
 `priority` | The order priority in which directives are applied. Directives with a smaller priority value will be applied before directives with a bigger priority value.
 `enabled ` | Indicates if the appended directives should be enabled or not. Defaults to `true`.
 
+---
+
+```lua
+tech.updateDirectives(name, directives)
+```
+
+Used to update just the directives string of previously appended directives. If the directives are enabled, they will be applied to the character automatically.
+
+Parameter | Description
+---|---
+`name` | Identifier of appended directives.
+`directives` | Valid [directives string](http://starbounder.org/Modding:Image_Processing_Directives). Can be empty (`""` or `nil`).
+
