@@ -5,4 +5,5 @@ This wiki should help you set up the tech directives library in your own tech mo
 If anything is missing, please report it by opening a [new Issue](https://github.com/Silverfeelin/Starbound-TechDirectives/issues/new?title=Wiki:%20%3Ctitle%3E). Make sure you change the title and add a description!
 
 ### [[Setting Up]]
+### [[Documentation]]
 ### [[Redistribution]]
