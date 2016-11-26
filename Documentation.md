@@ -6,7 +6,7 @@
 
 ---
 
-#### appendDirectives
+### appendDirectives
 
 ```lua
 tech.appendDirectives(name, directives, priority, enabled)
@@ -23,7 +23,7 @@ Parameter | Description
 
 ---
 
-#### updateDirectives
+### updateDirectives
 
 ```lua
 tech.updateDirectives(name, directives)
@@ -38,7 +38,7 @@ Parameter | Description
 
 ---
 
-#### toggleDirectives
+### toggleDirectives
 
 ```lua
 tech.toggleDirectives(name, enabled)
