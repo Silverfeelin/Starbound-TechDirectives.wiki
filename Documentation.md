@@ -44,7 +44,7 @@ Parameter | Description
 tech.toggleDirectives(name, enabled)
 ```
 
-Used to enable or disable previously appended directives. The directives will be applied to your character in both case.
+Used to enable or disable previously appended directives. The directives will be applied to your character in both cases.
 
 Parameter | Description
 ---|---
