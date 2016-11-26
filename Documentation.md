@@ -1,8 +1,8 @@
 #### Quick Reference
 
-* [appendDirectives](#appendDirectives)
-* [updateDirectives](#updateDirectives)
-* [toggleDirectives](#toggleDirectives)
+* [appendDirectives](#appenddirectives)
+* [updateDirectives](#updatedirectives)
+* [toggleDirectives](#toggledirectives)
 
 ---
 
