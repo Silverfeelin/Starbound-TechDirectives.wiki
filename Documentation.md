@@ -50,3 +50,19 @@ Parameter | Description
 ---|---
 `name` | Identifier of appended directives.
 `enabled ` | Indicates if the appended directives should be enabled or not. Defaults to the opposite of the current status.
+
+### enableDirectives
+
+```lua
+tech.enableDirectives(name)
+```
+
+Enables previously appended directives. See [toggleDirectives](#toggledirectives).
+
+### disableDirectives
+
+```lua
+tech.disableDirectives(name)
+```
+
+Disables previously appended directives. See [toggleDirectives](#toggledirectives).
