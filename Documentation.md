@@ -121,6 +121,14 @@ Parameter | Description
 
 You generally do not have to use these functions, but they might come in handy while implementing the library.
 
+### getParentDirectives
+
+```lua
+tech.getParentDirectives()
+```
+
+Returns the full directives string, which is applied at the end of an update tick when `tech.applyDirectives()` is called.
+
 ### getDirectives
 
 ```lua
@@ -137,7 +145,7 @@ Parameter | Description
 ### logDirectives
 
 ```lua
-tech.logDirectves(enabled, disabled)
+tech.logDirectives(enabled, disabled)
 ```
 
 Used to log the names of all enabled and/or disabled appended directives.
