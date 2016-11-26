@@ -1,5 +1,6 @@
 #### Quick Reference
 
+* [applyDirectives](#applydirectives)
 * [appendDirectives](#appenddirectives)
 * [updateDirectives](#updatedirectives)
 * [toggleDirectives](#toggledirectives)
@@ -7,6 +8,20 @@
 * [enableDirectives](#enabledirectives)
 * [disableDirectives](#disabledirectives)
 * [removeDirectives](#removedirectives)
+
+* [Debugging functions](#debugging)
+
+---
+
+### applyDirectives
+
+```lua
+tech.applyDirectives()
+```
+
+Used to tell the library to apply all directives near the end of this update tick. Note that this is automatically called by just about any other function that affects the directives.
+
+Multiple calls within one update tick do not cause problems.
 
 ---
 
@@ -101,3 +116,5 @@ Parameter | Description
 `name` | Identifier of appended directives.
 
 ---
+
+## Debugging
