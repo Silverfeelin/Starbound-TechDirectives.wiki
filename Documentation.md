@@ -3,6 +3,10 @@
 * [appendDirectives](#appenddirectives)
 * [updateDirectives](#updatedirectives)
 * [toggleDirectives](#toggledirectives)
+* [updateDirectivesPriority](#updatedirectivespriority)
+* [enableDirectives](#enabledirectives)
+* [disableDirectives](#disabledirectives)
+* [removeDirectives](#removedirectives)
 
 ---
 
@@ -30,6 +34,21 @@ tech.updateDirectives(name, directives)
 ```
 
 Used to update just the directives string of previously appended directives. If the directives are enabled, they will be applied to the character automatically.
+
+Parameter | Description
+---|---
+`name` | Identifier of appended directives.
+`directives` | Valid [directives string](http://starbounder.org/Modding:Image_Processing_Directives). Can be empty (`""` or `nil`).
+
+---
+
+### setDirectivesPriority
+
+```lua
+tech.updateDirectives(name, priority)
+```
+
+Used to update the priority of appended directives.
 
 Parameter | Description
 ---|---
@@ -66,3 +85,19 @@ tech.disableDirectives(name)
 ```
 
 Disables previously appended directives. See [toggleDirectives](#toggledirectives).
+
+---
+
+### removeDirectives
+
+```lua
+tech.removeDirectives(name)
+```
+
+Used to remove previously appended directives, regardless of whether they're enabled or disabled. If the removed directives were previously enabled, the new directives will be applied to the character.
+
+Parameter | Description
+---|---
+`name` | Identifier of appended directives.
+
+---
