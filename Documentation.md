@@ -1,4 +1,9 @@
+#### Quick Reference
+[tech.appendDirectives](#test)
 
+---
+
+<p id="test"></p>
 ```lua
 tech.appendDirectives(name, directives, priority, enabled)
 ```
